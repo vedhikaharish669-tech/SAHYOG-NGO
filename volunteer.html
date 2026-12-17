@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer | SAHYOG Foundation</title>
+  <meta name="description" content="Explore volunteer opportunities at SAHYOG Foundation and try the demonstration registration form. No data is sent to a real NGO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar" id="liveDateTime" aria-live="off"></div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="SAHYOG Foundation home">SAH<span>YOG</span><small>Foundation</small></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="causes.html">Causes</a>
+        <a href="donate.html">Donate</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html" class="btn btn-primary">Donate Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small" style="background-image:url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1800&q=80')" aria-label="Volunteer">
+      <div class="hero-inner">
+        <h1>Lend your hands. Share your heart.</h1>
+        <p>Volunteers are the heartbeat of SAHYOG. Find a way to help that fits your life.</p>
+        <div class="btn-group"><a href="#register" class="btn btn-primary">Register to Volunteer</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="why-volunteer">
+      <div class="container split">
+        <div>
+          <h2>Why volunteer with us</h2>
+          <p>You do not need special skills, only time and care. Our coordinators match you with work you enjoy and train you for it.</p>
+          <ul class="checklist"><li>Flexible hours, weekends or weekdays</li><li>Training and a friendly team</li><li>Real, visible community impact</li></ul>
+        </div>
+        <img class="rounded-img fade-target" src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=80" alt="Volunteers smiling while packing supplies" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section alt" id="opportunities">
+      <div class="container">
+        <div class="section-head"><h2>Volunteer opportunities</h2></div>
+        <div class="grid grid-4">
+          <article class="card card-pad"><h3>Teaching</h3><p class="muted">Help children with reading, maths and homework.</p></article>
+          <article class="card card-pad"><h3>Health camps</h3><p class="muted">Assist at clinics with registration and guidance.</p></article>
+          <article class="card card-pad"><h3>Food drives</h3><p class="muted">Cook, pack and serve meals in the community.</p></article>
+          <article class="card card-pad"><h3>Fundraising</h3><p class="muted">Organise events and spread the word online.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="counters" aria-label="Community impact">
+      <div class="container grid grid-3">
+        <div class="counter-box"><span class="counter" data-target="3400">0</span><span class="counter-label">Active volunteers</span></div>
+        <div class="counter-box"><span class="counter" data-target="52000">0</span><span class="counter-label">Hours given</span></div>
+        <div class="counter-box"><span class="counter" data-target="220">0</span><span class="counter-label">Communities served</span></div>
+      </div>
+      <p style="text-align:center;margin:1.5rem 0 0;font-size:.85rem;opacity:.8">Demonstration figures, not real achievements.</p>
+    </section>
+
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head"><h2>Volunteer benefits</h2></div>
+        <div class="grid grid-3">
+          <article class="card card-pad"><h3>New skills</h3><p class="muted">Build leadership, teamwork and communication experience.</p></article>
+          <article class="card card-pad"><h3>Certificate</h3><p class="muted">Receive a recognition certificate after your service hours.</p></article>
+          <article class="card card-pad"><h3>Friendship</h3><p class="muted">Meet kind, like-minded people from across your city.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="register">
+      <div class="container" style="max-width:760px">
+        <div class="section-head"><h2>Volunteer registration</h2></div>
+        <p class="demo-note"><strong>Demonstration only:</strong> this is a frontend exercise. Your registration is not sent to any real NGO and nothing is stored.</p>
+        <div class="form-card">
+          <form id="volunteerForm" novalidate>
+            <div class="form-group"><label for="vName">Full name</label><input type="text" id="vName" autocomplete="name" placeholder="Your full name"><p class="error-msg" role="alert"></p></div>
+            <div class="form-group"><label for="vEmail">Email</label><input type="email" id="vEmail" autocomplete="email" placeholder="name@example.com"><p class="error-msg" role="alert"></p></div>
+            <div class="form-group"><label for="vPhone">Phone number</label><input type="tel" id="vPhone" autocomplete="tel" placeholder="10-digit mobile number"><p class="error-msg" role="alert"></p></div>
+            <div class="form-group">
+              <label for="vInterest">Area of interest</label>
+              <select id="vInterest"><option value="">Select an area</option><option>Teaching</option><option>Health camps</option><option>Food drives</option><option>Fundraising and events</option></select>
+              <p class="error-msg" role="alert"></p>
+            </div>
+            <div class="form-group">
+              <label for="vAvailability">Availability</label>
+              <select id="vAvailability"><option value="">Select availability</option><option>Weekday mornings</option><option>Weekday evenings</option><option>Weekends</option><option>Flexible</option></select>
+              <p class="error-msg" role="alert"></p>
+            </div>
+            <div class="form-group"><label for="vIntro">Short introduction</label><textarea id="vIntro" placeholder="Tell us a little about yourself and why you want to help (20+ characters)"></textarea><p class="error-msg" role="alert"></p></div>
+            <div class="form-group">
+              <label class="check-row" for="vTerms"><input type="checkbox" id="vTerms"> <span>I understand this is a demonstration and I accept the terms and conditions.</span></label>
+              <p class="error-msg" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn-dark">Register to Volunteer</button>
+          </form>
+          <div class="success-box" id="volunteerSuccess" role="status">
+            <h3>Welcome aboard, <span id="volSuccessName"></span>!</h3>
+            <p>Your demonstration registration passed validation. <strong>It was not sent to any real organisation.</strong></p>
+            <button type="button" class="btn btn-primary" id="volunteerReset">Register another person</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div><h4>SAHYOG Foundation</h4><p>Small Acts. Greater Humanity.</p><p style="font-size:.85rem">A fictional NGO for academic demonstration.</p></div>
+      <div><h4>Quick links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="causes.html">Causes</a></li><li><a href="donate.html">Donate</a></li><li><a href="volunteer.html">Volunteer</a></li></ul></div>
+      <div><h4>Contact (demo)</h4><ul><li>12 Demo Road, Sample City, India</li><li>+91 90000 00000</li><li>hello@sahyog-demo.example</li></ul></div>
+      <div><h4>Follow us</h4><div class="socials"><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="X">X</a><a href="#" aria-label="LinkedIn">LinkedIn</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span id="year">2026</span> SAHYOG Foundation. Demonstration project.</span><span>Images via Unsplash</span></div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

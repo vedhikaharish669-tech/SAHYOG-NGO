@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate | SAHYOG Foundation</title>
+  <meta name="description" content="Try the SAHYOG Foundation donation form. This is a frontend demonstration only: no real payment is made.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar" id="liveDateTime" aria-live="off"></div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a href="index.html" class="logo" aria-label="SAHYOG Foundation home">SAH<span>YOG</span><small>Foundation</small></a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="causes.html">Causes</a>
+        <a href="donate.html">Donate</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="donate.html" class="btn btn-primary">Donate Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small" style="background-image:url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1800&q=80')" aria-label="Donate">
+      <div class="hero-inner">
+        <h1>Give a little. Change a lot.</h1>
+        <p>Choose an amount and see how giving would work.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split" style="align-items:start">
+        <div>
+          <p class="demo-note"><strong>Demonstration only:</strong> this form is an academic frontend exercise. No real payment will be made, no payment details are collected and nothing is sent to any server.</p>
+          <div class="form-card">
+            <h2>Make a donation</h2>
+            <form id="donateForm" novalidate>
+              <div class="form-group">
+                <label for="donorName">Full name</label>
+                <input type="text" id="donorName" name="name" autocomplete="name" placeholder="Your full name">
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="donorEmail">Email address</label>
+                <input type="email" id="donorEmail" name="email" autocomplete="email" placeholder="name@example.com">
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="donorPhone">Phone number</label>
+                <input type="tel" id="donorPhone" name="phone" autocomplete="tel" placeholder="10-digit mobile number">
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <div class="form-group" id="frequencyGroup">
+                <fieldset>
+                  <legend>Donation frequency</legend>
+                  <div class="radio-row">
+                    <label><input type="radio" name="frequency" value="One-time"> One-time</label>
+                    <label><input type="radio" name="frequency" value="Monthly"> Monthly</label>
+                  </div>
+                </fieldset>
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <div class="form-group" style="margin-bottom:.6rem">
+                <span class="label-like" style="font-weight:700;color:var(--forest);font-size:.95rem;display:block;margin-bottom:.4rem">Choose an amount</span>
+                <div class="amount-row">
+                  <button type="button" class="amount-btn" data-amount="100" aria-pressed="false">&#8377;100</button>
+                  <button type="button" class="amount-btn" data-amount="500" aria-pressed="false">&#8377;500</button>
+                  <button type="button" class="amount-btn" data-amount="1000" aria-pressed="false">&#8377;1,000</button>
+                  <button type="button" class="amount-btn" data-amount="2000" aria-pressed="false">&#8377;2,000</button>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="customAmount">Or enter a custom amount (&#8377;)</label>
+                <input type="text" id="customAmount" name="amount" inputmode="decimal" placeholder="Maximum &#8377;1,00,000 for this demo">
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <div class="form-group">
+                <label for="donorMessage">Message (optional)</label>
+                <textarea id="donorMessage" name="message" placeholder="Share a few words of encouragement"></textarea>
+              </div>
+              <div class="form-group">
+                <label class="check-row" for="donorTerms"><input type="checkbox" id="donorTerms" name="terms"> <span>I understand this is a demonstration and I accept the terms and conditions.</span></label>
+                <p class="error-msg" role="alert"></p>
+              </div>
+              <button type="submit" class="btn btn-dark">Submit Donation</button>
+            </form>
+            <div class="success-box" id="donateSuccess" role="status">
+              <h3>Thank you, <span id="successName"></span>!</h3>
+              <p>Your demonstration pledge of <strong id="successAmount"></strong> was validated successfully.</p>
+              <p><strong>No payment was made and no donation was processed.</strong> This is a frontend exercise only.</p>
+              <button type="button" class="btn btn-primary" id="donateReset">Try another amount</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary-card" aria-labelledby="impactHeading">
+          <h3 id="impactHeading">Impact summary</h3>
+          <p id="impactSummary">Choose an amount to see an illustrative impact.</p>
+          <ul>
+            <li><strong>&#8377;100</strong> could notionally fund learning supplies for a child.</li>
+            <li><strong>&#8377;500</strong> could notionally fund a health check-up.</li>
+            <li><strong>&#8377;1,000</strong> could notionally feed a family for a week.</li>
+            <li><strong>&#8377;2,000</strong> could notionally help provide a water filter.</li>
+          </ul>
+          <p style="font-size:.85rem;margin-top:1rem;opacity:.85">All impact examples are fictional and for demonstration only.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div><h4>SAHYOG Foundation</h4><p>Small Acts. Greater Humanity.</p><p style="font-size:.85rem">A fictional NGO for academic demonstration.</p></div>
+      <div><h4>Quick links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="causes.html">Causes</a></li><li><a href="donate.html">Donate</a></li><li><a href="volunteer.html">Volunteer</a></li></ul></div>
+      <div><h4>Contact (demo)</h4><ul><li>12 Demo Road, Sample City, India</li><li>+91 90000 00000</li><li>hello@sahyog-demo.example</li></ul></div>
+      <div><h4>Follow us</h4><div class="socials"><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="X">X</a><a href="#" aria-label="LinkedIn">LinkedIn</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span id="year">2026</span> SAHYOG Foundation. Demonstration project.</span><span>Images via Unsplash</span></div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
